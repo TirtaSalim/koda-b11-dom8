@@ -1,0 +1,26 @@
+.search-bar {
+    width: 240px;
+    height: 50px;
+}
+
+
+.view {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+}
+
+.view div {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+}
+
+.view img {
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+}
+
